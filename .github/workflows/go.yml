@@ -25,7 +25,7 @@ jobs:
     - name: Test
       run: go test -v ./...
 
-  test-race:
+  tests-race:
     needs: build
     runs-on: ubuntu-latest
     steps:
